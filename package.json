@@ -1,0 +1,31 @@
+{
+  "name": "mctiers-discord-bot",
+  "version": "1.0.0",
+  "description": "Discord Bot für Minecraft Tier-Testing mit Queue-Management und Waitlist-System",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "db:push": "drizzle-kit push"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "minecraft",
+    "tier-testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2",
+    "@supabase/supabase-js": "^2.86.0",
+    "axios": "^1.6.5",
+    "discord.js": "^14.14.1",
+    "dotenv": "^17.2.3",
+    "drizzle-kit": "^0.31.6",
+    "drizzle-orm": "^0.44.7",
+    "express": "^5.1.0",
+    "lowdb": "^7.0.1",
+    "ws": "^8.18.3"
+  }
+}
